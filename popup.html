@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Thrillax SEO Inspector</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand">
+        <img class="mark" src="icons/icon32.png" width="28" height="28" alt="" />
+        <div>
+          <h1>SEO Inspector</h1>
+          <p class="tagline">On-page check for this tab</p>
+        </div>
+      </div>
+      <button type="button" id="copyBtn" class="copy" disabled>Copy report</button>
+    </header>
+
+    <p id="pageUrl" class="page-url" hidden></p>
+    <div id="status" class="status">Reading this page...</div>
+    <main id="report" hidden></main>
+
+    <footer class="foot">
+      <a
+        href="https://www.thrillax.com/tools/?utm_source=seo-inspector&amp;utm_medium=extension&amp;utm_campaign=free-tool"
+        target="_blank"
+        rel="noopener noreferrer"
+        >Free tool by Thrillax</a
+      >
+    </footer>
+    <script src="popup.js"></script>
+  </body>
+</html>
