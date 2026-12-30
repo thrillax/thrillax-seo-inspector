@@ -1,0 +1,308 @@
+:root {
+  --navy: #362f53;
+  --sky: #50b0e3;
+  --white: #ffffff;
+  --navy-soft: #4a4268;
+  --sky-soft: #e8f6fc;
+  --line: #d7eaf5;
+  --muted: #6b6580;
+  --warn: #8a4b12;
+  --warn-bg: #fff4e8;
+  --bad: #8b2942;
+  --bad-bg: #fdecef;
+  --ok: #1d6b4f;
+  --ok-bg: #e7f6ef;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 400px;
+  max-height: 580px;
+  background: var(--white);
+  color: var(--navy);
+  font: 13px/1.45 Inter, "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 420px;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  background: var(--navy);
+  color: var(--white);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.mark {
+  border-radius: 6px;
+  flex: 0 0 auto;
+}
+
+.top h1 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.tagline {
+  margin: 1px 0 0;
+  color: var(--sky);
+  font-size: 11px;
+}
+
+.copy {
+  border: 0;
+  border-radius: 999px;
+  padding: 7px 12px;
+  background: var(--sky);
+  color: var(--navy);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.copy:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.copy:not(:disabled):hover {
+  filter: brightness(1.05);
+}
+
+.page-url {
+  margin: 0;
+  padding: 8px 14px;
+  background: var(--sky-soft);
+  color: var(--navy-soft);
+  font-size: 11px;
+  word-break: break-all;
+  border-bottom: 1px solid var(--line);
+}
+
+.status {
+  padding: 18px 14px;
+  color: var(--muted);
+}
+
+.status.error {
+  color: var(--bad);
+}
+
+#report {
+  overflow: auto;
+  padding: 8px 14px 12px;
+  flex: 1 1 auto;
+}
+
+.section {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.section:last-child {
+  border-bottom: 0;
+}
+
+.section h2 {
+  margin: 0 0 8px;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sky);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 8px;
+  margin: 0 0 6px;
+}
+
+.row:last-child {
+  margin-bottom: 0;
+}
+
+.label {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.value {
+  word-break: break-word;
+}
+
+.value.empty {
+  color: var(--muted);
+  font-style: italic;
+}
+
+.hint {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.hint.good {
+  background: var(--ok-bg);
+  color: var(--ok);
+}
+
+.hint.short,
+.hint.long,
+.hint.warn {
+  background: var(--warn-bg);
+  color: var(--warn);
+}
+
+.hint.bad {
+  background: var(--bad-bg);
+  color: var(--bad);
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.metric {
+  background: var(--sky-soft);
+  border-radius: 8px;
+  padding: 8px;
+  text-align: center;
+}
+
+.metric strong {
+  display: block;
+  font-size: 16px;
+}
+
+.metric span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.outline {
+  margin: 4px 0 0;
+  padding-left: 16px;
+}
+
+.outline .outline {
+  margin-top: 2px;
+}
+
+.outline li {
+  margin: 3px 0;
+}
+
+.outline .lvl {
+  color: var(--sky);
+  font-weight: 700;
+  margin-right: 4px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chip {
+  background: var(--sky-soft);
+  color: var(--navy);
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: 12px;
+}
+
+.note {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.ext-link {
+  color: var(--navy);
+  font-weight: 700;
+}
+
+details {
+  margin-top: 6px;
+}
+
+summary {
+  cursor: pointer;
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.plain-list {
+  margin: 6px 0 0;
+  padding-left: 16px;
+}
+
+.plain-list li {
+  margin: 3px 0;
+  word-break: break-all;
+}
+
+.kv {
+  margin: 0;
+}
+
+.kv div {
+  display: grid;
+  grid-template-columns: 118px 1fr;
+  gap: 8px;
+  margin: 0 0 5px;
+}
+
+.kv dt {
+  color: var(--muted);
+}
+
+.kv dd {
+  margin: 0;
+  word-break: break-word;
+}
+
+.foot {
+  padding: 10px 14px;
+  background: var(--navy);
+  text-align: center;
+}
+
+.foot a {
+  color: var(--sky);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.foot a:hover {
+  text-decoration: underline;
+}

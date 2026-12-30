@@ -1,0 +1,24 @@
+Thrillax SEO Inspector is a free Chrome extension that shows a page's on-page SEO the moment you click the toolbar icon.
+
+Use it on any regular website to review:
+
+- Title and meta description, with length and a simple good / too short / too long hint
+- Canonical URL, meta robots, language, and viewport
+- H1 to H6 outline, including missing or multiple H1 flags
+- JSON-LD structured data types and whether microdata is present
+- A link to the Rich Results Test for the current URL
+- Open Graph and Twitter card tags
+- Images missing alt text, with an expandable list
+- Internal, external, and nofollow link counts
+- Word count
+- Copy report, a plain-text summary you can paste into notes or a ticket
+
+Privacy
+The extension collects nothing. It uses only activeTab and scripting, runs locally in the tab you inspect, and makes no network calls unless you click a link. No analytics, no tracking, and no remote code.
+
+How to use
+1. Open a web page.
+2. Click the Thrillax SEO Inspector icon.
+3. Read the popup, or copy the report.
+
+Free tool by Thrillax: https://www.thrillax.com/tools/?utm_source=seo-inspector&utm_medium=extension&utm_campaign=free-tool
